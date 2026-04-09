@@ -14,8 +14,7 @@ public class Tabuleiro {
     public void randomizar(RandomGenerator gerador, int origem, int limite) {
         for (int l = 0; l < linhas; l++) {
             for (int c = 0; c < colunas; c++) {
-//                tabuleiro[l][c] = gerador.nextInt(origem, limite);
-                tabuleiro[l][c] = 1;
+                tabuleiro[l][c] = gerador.nextInt(origem, limite);
             }
         }
     }
@@ -26,7 +25,7 @@ public class Tabuleiro {
 
         for (int linha = 0; linha < linhas; linha++) {
             for (int coluna = 0; coluna < colunas; coluna++) {
-                String celulaFormatada = String.format("%3s", tabuleiro[linha][coluna]);
+                String celulaFormatada = String.format("%3d", tabuleiro[linha][coluna]);
 
                 if (coluna + 1 == colunas) {
                     System.out.print(celulaFormatada + " |\n");
